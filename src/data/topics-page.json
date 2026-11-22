@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-20T11:30:07.517Z",
+  "capturedAt": "2026-11-22T01:15:30.972Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
-    "python",
-    "security",
-    "machine-learning",
-    "school-project",
-    "growth",
-    "poc",
-    "cve",
-    "bounties",
-    "ai-agents",
-    "makefun"
+    "cpp",
+    "vulkan",
+    "imgui",
+    "multithreading",
+    "performance-tuning",
+    "directx-11",
+    "directx-12",
+    "system-design",
+    "win32-api",
+    "windows-11"
   ]
 }

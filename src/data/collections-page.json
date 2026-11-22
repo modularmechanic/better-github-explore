@@ -1,12 +1,12 @@
 {
-  "capturedAt": "2026-11-20T11:30:07.517Z",
+  "capturedAt": "2026-11-22T01:15:30.972Z",
   "hero": {
     "title": "Collections",
     "blurb": "Curated lists and insight into burgeoning industries, topics, and communities."
   },
   "order": [
-    "game-engines",
     "learn-to-code",
+    "made-in-brazil",
     "pixel-art-tools",
     "choosing-projects",
     "clean-code-linters",
