@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-22T01:15:30.972Z",
+  "capturedAt": "2026-12-17T22:01:09.074Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
-    "cpp",
-    "vulkan",
-    "imgui",
-    "multithreading",
-    "performance-tuning",
-    "directx-11",
-    "directx-12",
-    "system-design",
-    "win32-api",
-    "windows-11"
+    "python",
+    "docker",
+    "ai-agents",
+    "agent-skills",
+    "claude-skill",
+    "ai-skill",
+    "antigravity-skill",
+    "universal-skills",
+    "vbc-workflow-automation",
+    "vbc-product-management"
   ]
 }
