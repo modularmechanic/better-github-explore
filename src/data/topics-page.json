@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T22:01:09.074Z",
+  "capturedAt": "2026-12-26T21:45:14.862Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
+    "javascript",
     "python",
-    "docker",
+    "windows",
+    "dart",
+    "rust",
+    "healthcare",
+    "flutter",
+    "arabic",
     "ai-agents",
-    "agent-skills",
-    "claude-skill",
-    "ai-skill",
-    "antigravity-skill",
-    "universal-skills",
-    "vbc-workflow-automation",
-    "vbc-product-management"
+    "fastapi"
   ]
 }

@@ -1,18 +1,6 @@
 {
-  "syncedAt": "2026-12-17T21:59:29.606Z",
+  "syncedAt": "2026-12-26T21:43:44.363Z",
   "events": [
-    {
-      "title": "Building for the Frontier Firm: What's Next for GitHub + AI",
-      "description": "Join us to explore the future of agentic development and how GitHub powers trusted, autonomous workflows. Online December 17, 11am-12pm PDT",
-      "url": "https://github.registration.goldcast.io/events/dfdf494e-ecfb-4a87-b8f4-554b3cd8bf3f",
-      "cta": "Register here",
-      "date": "2026-12-17T00:00:00.000Z",
-      "image": "https://images.ctfassets.net/8aevphvgewt8/17w431sD3M3YV8KQLeX8q0/46c02954b146f97ba3ca76a5fc677390/event-141-image",
-      "type": "Virtual",
-      "region": "AMER",
-      "topic": null,
-      "availability": "Live"
-    },
     {
       "title": "Building the agentic SDLC",
       "description": "See how to move from AI-assisted coding to an agentic SDLC with Copilot. Online January 6, 2027 | 9am PST | 12pm EST",

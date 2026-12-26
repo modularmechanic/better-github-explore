@@ -1,13 +1,13 @@
 {
-  "capturedAt": "2026-12-17T22:01:09.074Z",
+  "capturedAt": "2026-12-26T21:45:14.862Z",
   "hero": {
     "title": "Collections",
     "blurb": "Curated lists and insight into burgeoning industries, topics, and communities."
   },
   "order": [
-    "learn-to-code",
-    "made-in-brazil",
+    "github-copilot-sdk-contest-winners",
     "game-engines",
+    "made-in-brazil",
     "choosing-projects",
     "clean-code-linters",
     "open-journalism",
@@ -20,6 +20,7 @@
     "github-pages-examples",
     "hacking-minecraft",
     "javascript-game-engines",
+    "learn-to-code",
     "machine-learning",
     "made-in-africa",
     "net-neutrality",
