@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T17:13:25.797Z",
+  "capturedAt": "2026-12-29T23:31:53.244Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
-    "react",
-    "javascript",
     "python",
-    "windows",
+    "macos",
+    "rust",
+    "mac",
     "typescript",
-    "translation",
-    "ai-agents",
-    "read-only-upstream-snapshot",
-    "zero-patches",
-    "not-used-by-tantrh"
+    "crypto",
+    "deprecated",
+    "premium",
+    "macos-app",
+    "2027"
   ]
 }

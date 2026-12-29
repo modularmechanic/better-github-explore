@@ -1,12 +1,12 @@
 {
-  "capturedAt": "2026-12-29T17:13:25.797Z",
+  "capturedAt": "2026-12-29T23:31:53.244Z",
   "hero": {
     "title": "Collections",
     "blurb": "Curated lists and insight into burgeoning industries, topics, and communities."
   },
   "order": [
-    "learn-to-code",
     "pixel-art-tools",
+    "learn-to-code",
     "github-copilot-sdk-contest-winners",
     "choosing-projects",
     "clean-code-linters",
