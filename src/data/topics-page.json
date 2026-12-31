@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T10:44:45.380Z",
+  "capturedAt": "2026-12-31T19:49:07.975Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -106,12 +106,12 @@
     "react",
     "nodejs",
     "javascript",
-    "css",
     "python",
     "windows",
-    "html",
-    "machine-learning",
     "typescript",
-    "ai-agents"
+    "cpp",
+    "mcp",
+    "ai-agents",
+    "fastapi"
   ]
 }
