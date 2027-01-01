@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-01T01:55:07.288Z",
+  "capturedAt": "2027-01-01T19:47:51.054Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
+    "nodejs",
+    "android",
     "python",
+    "java",
     "windows",
-    "macos",
     "rust",
-    "cli",
     "typescript",
-    "mcp",
-    "ai-agents",
-    "llm",
-    "claude-code"
+    "rest-api",
+    "postgresql",
+    "ai-agents"
   ]
 }
