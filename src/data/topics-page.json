@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-02T10:15:53.537Z",
+  "capturedAt": "2027-01-02T18:19:34.756Z",
   "hero": {
     "title": "Topics",
     "blurb": "Browse popular topics on GitHub."
@@ -103,15 +103,15 @@
     }
   ],
   "popular": [
-    "react",
-    "javascript",
-    "python",
-    "rust",
-    "cli",
-    "privacy",
+    "git",
     "typescript",
-    "ai-agents",
-    "fastapi",
-    "llm"
+    "open-data",
+    "post-quantum-cryptography",
+    "case-law",
+    "sarif",
+    "legal-tech",
+    "court-decisions",
+    "ml-dsa-87",
+    "apache-2-0"
   ]
 }
